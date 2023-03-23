@@ -8,3 +8,7 @@ Ideen:
 - Schlange
 - Scorpion killed spinnen. 
 - Scorpion physics Schwanz und Arme/Stachel
+- Nicht jedes mal Neustarten
+- Laserpointer
+- Mehr Spinnen
+
